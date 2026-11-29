@@ -1,10 +1,8 @@
-- 👋 Hi, I’m @Shaibi1
-- 👀 I’m interested in Image processing
-- 🌱 I’m currently learning Image segmentation using python
-- 💞️ I’m looking to collaborate on Medical Imaging
-- 📫 How to reach me ... contact with me at my mail shoaib.asrhad313@gmail.com
+# Hi there, I'm Shoaib 👋
 
-<!---
-Shaibi1/Shaibi1 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+- 🎓 I'm a PhD student in Biomedical Engineering at Dalian University of Technology.
+- 🔬 My research interests include Biomedical AI, Medical Image Analysis, and Deep Learning.
+- 🧠 Currently exploring AI agents, Large Language Models (LLMs), and medical image segmentation and classification.
+- 💻 I enjoy experimenting with Python and developing AI-driven solutions for healthcare.
+- 🤝 Open to collaborations in Biomedical AI, Medical Imaging, and Machine Learning.
+- 📫 Reach me at: [shoaib.asrhad313@gmail.com]
